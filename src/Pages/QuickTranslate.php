@@ -68,7 +68,7 @@ class QuickTranslate extends Page implements HasForms
             Select::make('selectedLocale')
                 ->options(collect(TranslationManagerPlugin::get()->getAvailableLocales())->pluck('code', 'code'))
                 ->label(__('translation-manager::translations.quick-translate-select-locale'))
-                ->reactive()
+                ->live()
                 ->afterStateUpdated(function ($state) {
                     $this->offset = 0;
                     $this->next();

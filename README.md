@@ -1,3 +1,5 @@
+# Added support for filament v5
+
 # Translation Manager
 
 <a href="https://github.com/kenepa/translation-manager">
@@ -24,6 +26,7 @@ Install via Composer.
 | <= 3.x         | 2.x   | \> 8.0      |
 | 4.x            | 3.x             | \> 8.1      |
 | 5.x            | 4.x             | \> 8.2      |
+| 6.x            | 5.x             | \> 8.4      |
 
 ```bash
 composer require kenepa/translation-manager
